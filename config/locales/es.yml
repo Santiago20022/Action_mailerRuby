@@ -1,0 +1,15 @@
+---
+es:
+  activerecord:
+    models:
+      Others: Categorías
+      one: Categoria
+  categories:
+    form:
+      description: descripcion
+      name: Nombre
+    new_categorie: Nueva categoría
+    new_category: Nueva categoría
+  common:
+    back: atras
+  hello: Hello world

@@ -1,0 +1,4 @@
+.nested-fields
+  = f.input :user_id, as: :select, collection: User.where.not(id: current_user&.id), prompt: "Selecciona un usuario"
+  = f.input :role, prompt: "Selecciona un rol"
+  = link_to_remove_association 'Eliminar participante', f
